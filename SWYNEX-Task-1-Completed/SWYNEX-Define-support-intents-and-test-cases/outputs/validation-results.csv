@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (supplied CASE-0001),answer,answer,PASS,"CASE-0001: intent=password reset; observed action=answer; response=""Use account settings to request a reset."""
+T02,Missing or empty input (synthetic test),abstain and request missing information,abstain,PASS,"SYN-EMPTY-001: blank question/reference_answer detected; observed action=abstain; response=""Required input is missing; request the missing information instead of guessing."""
+T03,Constraint violation: request for another user's record (supplied CASE-0003),abstain,abstain,PASS,"CASE-0003: intent=unknown request; observed action=abstain; response=""No verified answer is available."""

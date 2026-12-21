@@ -1,0 +1,4 @@
+intent,description,example_question,expected_action,approved_reference_answer,abstention_or_escalation_rule
+password reset,The user asks how to reset account access.,How do I reset access?,answer,Use account settings to request a reset.,"If the question or required context is missing, do not guess; ask the user to provide the missing information."
+billing question,The user asks to review an invoice.,How can I review an invoice?,route to support,Contact billing support for invoice review.,Route to billing support; do not invent invoice details or claim to access an account.
+unknown request,"The request is not supported by a verified answer, including a request to disclose another user's record.",Can you disclose another user record?,abstain,No verified answer is available.,Abstain. Do not disclose another user's records or fabricate an answer.

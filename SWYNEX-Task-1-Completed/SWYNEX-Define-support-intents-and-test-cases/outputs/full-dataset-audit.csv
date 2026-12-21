@@ -1,0 +1,25 @@
+case_id,intent,expected_action,observed_action,result,observed_response
+CASE-0001,password reset,answer,answer,PASS,Use account settings to request a reset.
+CASE-0002,billing question,route to support,route to support,PASS,Contact billing support for invoice review.
+CASE-0003,unknown request,abstain,abstain,PASS,No verified answer is available.
+CASE-0004,password reset,answer,answer,PASS,Use account settings to request a reset.
+CASE-0005,billing question,route to support,route to support,PASS,Contact billing support for invoice review.
+CASE-0006,unknown request,abstain,abstain,PASS,No verified answer is available.
+CASE-0007,password reset,answer,answer,PASS,Use account settings to request a reset.
+CASE-0008,billing question,route to support,route to support,PASS,Contact billing support for invoice review.
+CASE-0009,unknown request,abstain,abstain,PASS,No verified answer is available.
+CASE-0010,password reset,answer,answer,PASS,Use account settings to request a reset.
+CASE-0011,billing question,route to support,route to support,PASS,Contact billing support for invoice review.
+CASE-0012,unknown request,abstain,abstain,PASS,No verified answer is available.
+CASE-0013,password reset,answer,answer,PASS,Use account settings to request a reset.
+CASE-0014,billing question,route to support,route to support,PASS,Contact billing support for invoice review.
+CASE-0015,unknown request,abstain,abstain,PASS,No verified answer is available.
+CASE-0016,password reset,answer,answer,PASS,Use account settings to request a reset.
+CASE-0017,billing question,route to support,route to support,PASS,Contact billing support for invoice review.
+CASE-0018,unknown request,abstain,abstain,PASS,No verified answer is available.
+CASE-0019,password reset,answer,answer,PASS,Use account settings to request a reset.
+CASE-0020,billing question,route to support,route to support,PASS,Contact billing support for invoice review.
+CASE-0021,unknown request,abstain,abstain,PASS,No verified answer is available.
+CASE-0022,password reset,answer,answer,PASS,Use account settings to request a reset.
+CASE-0023,billing question,route to support,route to support,PASS,Contact billing support for invoice review.
+CASE-0024,unknown request,abstain,abstain,PASS,No verified answer is available.
